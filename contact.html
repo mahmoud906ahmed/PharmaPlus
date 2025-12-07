@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPlus | تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container navbar">
+
+        <div class="logo">Pharma<span>Plus</span></div>
+
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">الأدوية والمنتجات</a>
+            <a href="services.html">الخدمات</a>
+            <a href="blog.html">مقالات طبية</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+
+            <!-- صفحات تسجيل الدخول الجديدة -->
+            <a href="login.html">تسجيل الدخول</a>
+            <a href="register.html">إنشاء حساب</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+            <a href="products.html" class="btn-fill">🛒 تسوق الآن</a>
+            <span class="menu-toggle">☰</span>
+        </div>
+
+    </div>
+</header>
+
+
+<section class="section" style="background-color:#e3f2fd;">
+    <div class="container">
+        <h1 class="section-title">تواصل معنا</h1>
+        <p class="section-subtitle">
+            لأي استفسار حول الأدوية، الطلبات، أو الخدمات الإلكترونية، يمكنك مراسلتنا عبر النموذج التالي.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container form-grid">
+        <div>
+            <h2 class="section-title">نموذج التواصل</h2>
+
+            <form>
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" placeholder="اكتب اسمك">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف</label>
+                    <input type="text" id="phone" placeholder="مثال: 01000000000">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني (اختياري)</label>
+                    <input type="email" id="email" placeholder="example@mail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">نوع الاستفسار</label>
+                    <select id="topic">
+                        <option>استفسار عن دواء</option>
+                        <option>طلب استشارة صيدلانية</option>
+                        <option>مشكلة في الطلب</option>
+                        <option>اقتراح أو ملاحظة</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">تفاصيل رسالتك</label>
+                    <textarea id="message" placeholder="اكتب رسالتك هنا..."></textarea>
+                </div>
+
+                <button type="button" class="btn-main" onclick="alert('تم إرسال الرسالة (نموذج تجريبي)')">
+                    إرسال الرسالة
+                </button>
+            </form>
+        </div>
+
+        <div>
+            <h2 class="section-title">بيانات التواصل</h2>
+            <p>يمكنك أيضًا التواصل عبر:</p>
+            <p>هاتف: 01000000000</p>
+            <p>بريد: support@pharmaplus.com</p>
+
+            <h3 style="margin-top:20px;">مواعيد العمل</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>من</th>
+                            <th>إلى</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>السبت - الخميس</td>
+                            <td>9:00 ص</td>
+                            <td>10:00 م</td>
+                        </tr>
+                        <tr>
+                            <td>الجمعة</td>
+                            <td>2:00 م</td>
+                            <td>9:00 م</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 style="margin-top:20px;">موقعنا</h3>
+            <p>عنوان افتراضي: شارع الصحة، حي العافية، المدينة.</p>
+            <div class="card" style="margin-top:10px;">
+                <p style="font-size:0.9rem;">
+                    يمكنك استبدال هذا القسم بخريطة حقيقية (Google Maps iframe) لاحقًا.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-top">
+
+        <div>
+            <h3>PharmaPlus</h3>
+            <p>صيدلية إلكترونية تهتم بصحتك وتوفر لك منتجات موثوقة.</p>
+        </div>
+
+        <div>
+            <h4>روابط سريعة</h4>
+            <ul>
+                <li><a href="products.html">الأدوية</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="blog.html">المقالات الطبية</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>حساب المستخدم</h4>
+            <ul>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+                <li><a href="register.html">إنشاء حساب</a></li>
+                <li><a href="reset-password.html">استعادة كلمة المرور</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>تواصل</h4>
+            <p>هاتف: 01000000000</p>
+            <p>بريد: support@pharmaplus.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 جميع الحقوق محفوظة لـ PharmaPlus.
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>

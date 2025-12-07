@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPlus | تسجيل الدخول</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container navbar">
+
+        <div class="logo">Pharma<span>Plus</span></div>
+
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">الأدوية والمنتجات</a>
+            <a href="services.html">الخدمات</a>
+            <a href="blog.html">مقالات طبية</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+
+            <!-- صفحات تسجيل الدخول الجديدة -->
+            <a href="login.html">تسجيل الدخول</a>
+            <a href="register.html">إنشاء حساب</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+            <a href="products.html" class="btn-fill">🛒 تسوق الآن</a>
+            <span class="menu-toggle">☰</span>
+        </div>
+
+    </div>
+</header>
+
+
+<section class="section" style="background-color:#e3f2fd;">
+    <div class="container">
+        <h1 class="section-title">تسجيل الدخول</h1>
+        <p class="section-subtitle">
+            سجّل دخولك لحفظ وصفاتك، متابعة طلباتك، واستخدام خدمات التذكير بالدواء.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container form-grid">
+        <!-- نموذج تسجيل الدخول -->
+        <div>
+            <h2 class="section-title">مرحبًا بعودتك 👋</h2>
+
+            <form>
+                <div class="form-group">
+                    <label for="login-email">البريد الإلكتروني أو رقم الهاتف</label>
+                    <input type="text" id="login-email" placeholder="example@mail.com أو 01000000000">
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">كلمة المرور</label>
+                    <input type="password" id="login-password" placeholder="••••••••">
+                </div>
+
+                <div class="form-group" style="display:flex;align-items:center;justify-content:space-between;">
+                    <label style="display:flex;align-items:center;gap:5px;font-size:0.9rem;">
+                        <input type="checkbox" style="width:auto;">
+                        تذكرني
+                    </label>
+
+                    <a href="reset-password.html" style="font-size:0.9rem;text-decoration:underline;">
+                        نسيت كلمة المرور؟
+                    </a>
+                </div>
+
+                <button type="button" class="btn-main" onclick="alert('تسجيل الدخول هنا تجريبي فقط (Front-End)')">
+                    تسجيل الدخول
+                </button>
+
+                <p style="margin-top:10px;font-size:0.9rem;">
+                    ليس لديك حساب؟ 
+                    <a href="register.html" style="text-decoration:underline;">إنشاء حساب جديد</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- جانب تعريفي -->
+        <div>
+            <h2 class="section-title">مميزات حسابك على PharmaPlus</h2>
+            <ul style="margin-right:18px;font-size:0.95rem;">
+                <li>حفظ عناوين التوصيل المفضلة.</li>
+                <li>متابعة حالة الطلبات الحالية والسابقة.</li>
+                <li>إدارة الوصفات الطبية الخاصة بك.</li>
+                <li>تذكير تلقائي بمواعيد تناول الأدوية (نموذج).</li>
+            </ul>
+
+            <div class="card" style="margin-top:20px;">
+                <h3>تنبيه مهم</h3>
+                <p style="font-size:0.9rem;">
+                    هذه النسخة من الموقع هي نموذج Front-End فقط، ولا يوجد تسجيل حقيقي
+                    في قاعدة بيانات. يمكنك استخدامها كمشروع عرض (Portfolio أو كلية).
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-top">
+        <div>
+            <h3>PharmaPlus</h3>
+            <p>حساب واحد يكفي لإدارة صحتك الرقمية.</p>
+        </div>
+        <div>
+            <h4>روابط مفيدة</h4>
+            <ul>
+                <li><a href="register.html">إنشاء حساب جديد</a></li>
+                <li><a href="reset-password.html">استعادة كلمة المرور</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>دعم</h4>
+            <p>لأي مشكلة في الدخول، يمكنك مراسلتنا من صفحة تواصل معنا.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2025 جميع الحقوق محفوظة لـ PharmaPlus.
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

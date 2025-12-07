@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPlus | الأدوية والمنتجات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container navbar">
+
+        <div class="logo">Pharma<span>Plus</span></div>
+
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">الأدوية والمنتجات</a>
+            <a href="services.html">الخدمات</a>
+            <a href="blog.html">مقالات طبية</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+
+            <!-- صفحات تسجيل الدخول الجديدة -->
+            <a href="login.html">تسجيل الدخول</a>
+            <a href="register.html">إنشاء حساب</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+            <a href="products.html" class="btn-fill">🛒 تسوق الآن</a>
+            <span class="menu-toggle">☰</span>
+        </div>
+
+    </div>
+</header>
+
+
+<section class="section" style="background-color:#e3f2fd;">
+    <div class="container">
+        <h1 class="section-title">الأدوية والمنتجات</h1>
+        <p class="section-subtitle">
+            اختر من بين الأدوية المزمنة، الفيتامينات، العناية بالبشرة، ومنتجات أخرى.
+        </p>
+
+        <div class="form-grid" style="margin-top:15px;">
+            <div>
+                <div class="form-group">
+                    <label for="search">بحث عن منتج (عرض شكلي فقط):</label>
+                    <input type="text" id="search" placeholder="اكتب اسم الدواء أو المنتج">
+                </div>
+            </div>
+            <div>
+                <div class="form-group">
+                    <label>اختيار القسم:</label>
+                    <select>
+                        <option>كل الأقسام</option>
+                        <option>أدوية مزمنة</option>
+                        <option>أدوية عامة</option>
+                        <option>فيتامينات ومكملات</option>
+                        <option>العناية بالبشرة</option>
+                        <option>العناية بالشعر</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <p style="font-size:0.85rem;color:#555;margin-top:5px;">
+            (المحتوى ثابت – يمكنك لاحقًا ربط البحث والفلاتر بـ JavaScript لو حبيت.)
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title" id="chronic">أدوية مزمنة</h2>
+        <p class="section-subtitle">أدوية الضغط، السكر، القلب وغيرها.</p>
+
+        <div class="products-grid">
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Blood+Pressure" alt="">
+                <div class="product-body">
+                    <h3>دواء ضغط دم</h3>
+                    <p class="product-meta">جرعة يومية – وصفة مطلوبة</p>
+                    <p class="product-price">95 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">اسأل الصيدلي</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Diabetes" alt="">
+                <div class="product-body">
+                    <h3>أقراص سكر فموية</h3>
+                    <p class="product-meta">مريض السكر من النوع الثاني</p>
+                    <p class="product-price">130 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">تفاصيل الوصفة</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Heart" alt="">
+                <div class="product-body">
+                    <h3>دواء لتنظيم ضربات القلب</h3>
+                    <p class="product-meta">يستخدم تحت إشراف الطبيب</p>
+                    <p class="product-price">180 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">تفاصيل الوصفة</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background-color:#fff;">
+    <div class="container">
+        <h2 class="section-title" id="vitamins">الفيتامينات والمكملات</h2>
+        <p class="section-subtitle">دعم للمناعة، الطاقة، التركيز، وصحة العظام.</p>
+
+        <div class="products-grid">
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Multivitamin" alt="">
+                <div class="product-body">
+                    <h3>ملتي فيتامين يومي</h3>
+                    <p class="product-meta">بالغين – 30 قرص</p>
+                    <p class="product-price">110 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">استفسار عن المنتج</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Vitamin+D" alt="">
+                <div class="product-body">
+                    <h3>فيتامين D</h3>
+                    <p class="product-meta">للعظام والمناعة</p>
+                    <p class="product-price">90 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">استفسار عن الجرعة</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Omega+3" alt="">
+                <div class="product-body">
+                    <h3>أوميجا 3</h3>
+                    <p class="product-meta">صحة القلب والمخ</p>
+                    <p class="product-price">140 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">استفسار عن الاستخدام</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background-color:#e3f2fd;">
+    <div class="container">
+        <h2 class="section-title">منتجات العناية بالبشرة والشعر</h2>
+        <p class="section-subtitle">منتجات تجميلية وعلاجية موثوقة.</p>
+
+        <div class="products-grid">
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Moisturizer" alt="">
+                <div class="product-body">
+                    <h3>كريم ترطيب يومي</h3>
+                    <p class="product-meta">لجميع أنواع البشرة</p>
+                    <p class="product-price">160 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">استشارة للبشرة</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Hair+Serum" alt="">
+                <div class="product-body">
+                    <h3>سيروم للعناية بالشعر</h3>
+                    <p class="product-meta">ضد التقصف والتساقط</p>
+                    <p class="product-price">190 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">استشارة للشعر</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/300x200?text=Acne+Care" alt="">
+                <div class="product-body">
+                    <h3>غسول لعلاج حب الشباب</h3>
+                    <p class="product-meta">مناسب للبشرة الدهنية</p>
+                    <p class="product-price">135 جنيه</p>
+                </div>
+                <div class="product-actions">
+                    <a href="contact.html">اسأل الصيدلي</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">عروض خاصة</h2>
+        <p class="section-subtitle">بعض الباقات المخفضة.</p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>اسم الباقة</th>
+                        <th>المحتويات</th>
+                        <th>السعر قبل</th>
+                        <th>السعر بعد</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>باقة مناعة الأسرة</td>
+                        <td>فيتامين C + زنك + ملتي فيتامين</td>
+                        <td>350 جنيه</td>
+                        <td>290 جنيه</td>
+                    </tr>
+                    <tr>
+                        <td>باقة العناية بالبشرة</td>
+                        <td>غسول + كريم ترطيب + واقي شمس</td>
+                        <td>520 جنيه</td>
+                        <td>430 جنيه</td>
+                    </tr>
+                    <tr>
+                        <td>باقة العظام والمفاصل</td>
+                        <td>كالسيوم + فيتامين D + أوميجا 3</td>
+                        <td>480 جنيه</td>
+                        <td>410 جنيه</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p style="margin-top:10px;font-size:0.9rem;color:#555;">
+            لطلب أي باقة، يمكنك التواصل مباشرة من خلال صفحة <a href="contact.html" style="text-decoration:underline;">تواصل معنا</a>.
+        </p>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-top">
+
+        <div>
+            <h3>PharmaPlus</h3>
+            <p>صيدلية إلكترونية تهتم بصحتك وتوفر لك منتجات موثوقة.</p>
+        </div>
+
+        <div>
+            <h4>روابط سريعة</h4>
+            <ul>
+                <li><a href="products.html">الأدوية</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="blog.html">المقالات الطبية</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>حساب المستخدم</h4>
+            <ul>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+                <li><a href="register.html">إنشاء حساب</a></li>
+                <li><a href="reset-password.html">استعادة كلمة المرور</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>تواصل</h4>
+            <p>هاتف: 01000000000</p>
+            <p>بريد: support@pharmaplus.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 جميع الحقوق محفوظة لـ PharmaPlus.
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
